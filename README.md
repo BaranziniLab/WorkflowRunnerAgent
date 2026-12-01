@@ -32,6 +32,24 @@ uv run python scripts/build_brxt.py
 Do not edit `src/workflowrunneragent/_kit/` or `tests/kit_testing/`: they are vendored from the BRXT
 adapter kit in the Biorouter repository (`scripts/brxt-adapter-kit/`).
 
+## Provenance and credits
+
+Made by the Baranzini Lab (Wanjun Gu, UCSF).
+
+Original work of the Baranzini Lab.
+
+Version 0.2.0 of `workflowrunneragent` reports that this extension is retired.
+
+The extension and the Biorouter BRXT adapter kit 1.0.0 used for this release are licensed under Apache-2.0.
+
+### Contributors
+
+- Wanjun Gu, Baranzini Lab, UCSF: author
+
+This extension's copyright line and licence are in `LICENSE` and `NOTICE`.
+
+Curated and organized by Wanjun Gu, Baranzini Lab, UCSF.
+
 ## License
 
 Apache-2.0. See `LICENSE` and `NOTICE`.
